@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<title>Товар iPhone Mania</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header>iPhone Mania</header>
+<div class="container">
+<div id="product-card"></div>
+<button onclick="goBack()" class="home-btn">⬅ Вернуться</button>
+
+<!-- Поддержка -->
+<button id="support-btn" class="support-btn">Поддержка</button>
+<div id="support-popup" class="support-popup">
+  <span id="close-popup">&times;</span>
+  <p>Поддержка Telegram: <b>@SupiPhoneMania</b></p>
+</div>
+
+</div>
+<script src="js/product.js"></script>
+<script>
+const btn=document.getElementById("support-btn");
+const popup=document.getElementById("support-popup");
+const close=document.getElementById("close-popup");
+btn.addEventListener("click",()=>popup.style.display="block");
+close.addEventListener("click",()=>popup.style.display="none");
+window.addEventListener("click",e=>{if(e.target==popup) popup.style.display="none";});
+</script>
+</body>
+</html>

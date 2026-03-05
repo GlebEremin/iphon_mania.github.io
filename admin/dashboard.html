@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<title>Админка iPhone Mania</title>
+<link rel="stylesheet" href="admin.css">
+</head>
+<body>
+<h2>Панель управления</h2>
+<h3>Добавить товар</h3>
+<form method="POST" action="/api/products" enctype="multipart/form-data">
+<input name="title" placeholder="Название" required>
+<input name="price" placeholder="Цена" required>
+<textarea name="description" placeholder="Описание"></textarea>
+<textarea name="pros" placeholder="Плюсы"></textarea>
+<textarea name="cons" placeholder="Минусы"></textarea>
+<input type="file" name="images" multiple required>
+<button type="submit">Добавить</button>
+</form>
+<h3>Товары</h3>
+<div id="products"></div>
+<h3>Заказы</h3>
+<div id="orders"></div>
+<script src="admin.js"></script>
+</body>
+</html>
